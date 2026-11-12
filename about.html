@@ -9,7 +9,7 @@
     <header class="header-footer">
         <!-- Logo Header -->
             <a href="index.html"> 
-                <img src="imgs/svgs/Insta_PFP.jpg" width="50" class="logo" alt="go to homepage"> 
+                <img src="imgs/svgs/Insta_PFP.jpg" width="50" class="logo" alt="logo with two pink serif j's juxtaposing"> 
                 </a>
             <h1>JDESJGNS</h1>
             <a href=#footer> 
@@ -17,34 +17,28 @@
                 </a>
     </header>
     <main>
-            <section class="about">
+        <section class="about">
             <h2> Mixing Fun with Function! </h2>
-
-             <p>
-                <!-- Had to ask ChatGPT for help on span styling-->
-                <span style="font-weight: bold;"> Hello! I'm a Graphic/UXUI Designer based in Philadelphia, PA. </span>
-             </p>
-        <div id="about-box">
-             <p>
+        <!-- tried inline.. photo centered?? also referenced in css-->
+            <div id="about-box">
+            <p>
                 I'm Johanna/Jo, and I'm an aspiring International UXUI Designer at Drexel University. With a major in graphic design, a minor in UXUI, and, with great enthusiasm, a Certificate in Intermediate Japanese, I strive to work more deeply in international design. After studying abroad, co-ops abroad, plentiful club activities, working extracurriculars, I am proud to say I strive to continue my pursuit of research more about User Experiences, Interviewing, and using that knowledge to create designs that aren't just appealing, but accessible and of great utility.
              </p>
-        </div>
-            <!-- a friend helped me figure image sourcing this-->
             <img src="imgs/edited imgs/jo-thai.jpg" alt="black woman in traditional Thai wear at Wat Arun Temple", width="300">
-
-            <!-- why is the header not registering??-->
-            </section>
-        <section class="education">
-            <h3> Education </h3>
-        <u1>
-            <h4> Drexel University </h4>
-            <li>April - August 2024</li>
-            <h4> Tamagawa University </h4>
-            <li> September 2023 - June 2027 </li>
-        </ul>
+        </div>
         </section>
-         <section class="experience">
-            <h3> Work Experience </h3>
+            <section class="education">
+            <h3> Education </h3>
+            <u1>
+                <h4> Drexel University </h4>
+                <li>April - August 2024</li>
+                <h4> Tamagawa University </h4>
+                <li> September 2023 - June 2027 </li>
+            </ul>
+        </class> 
+        </section>
+            <section class="experience">
+                <h3> Work Experience </h3>
         <u1>
             <p> SINGAPORE </p>
             <h4> Previously @City of Tomorrow </h4>
@@ -76,21 +70,25 @@
     </section>
     </main>
      <footer id= "footer" class="header-footer">
+        <!-- how to do selected page, underlined when on said page, assign "present" page class? -->
         <nav aria-label="Primary">
             <ul>
-                <li> <a href="index.html">works</a> </li>
-                <li> <a href="about.html">about</a> </li>
-                <li> <a href="contact.html">contact</a> </li>
-                <li> <a href="#top">back to top</a> </li>
+                <li> <a href="index.html"> My Works </a> </li>
+                <li> <a href="about.html" class= "active">About</a> </li>
+                <li> <a href="contact.html">Contact</a> </li>
+                <li> <a href="#top">Back to Top</a> </li>
             </ul>
         </nav>
-            <p>JDESJGNS @ 2026</p>
             <!-- can't replace existing external tabs to prevent spam because of noopener? 
             advice from chat))-->
             <a href="https://www.instagram.com/jdesjgns/" target="external" rel="noopener noreferrer">
-            <img src="imgs/svgs/svg-instagram.png" alt="instagram logo" width="50"> </a>
+            <img src="imgs/svgs/svg-instagram-white.webp" alt="white instagram logo" width="50"> </a>
             <a href="https://www.linkedin.com/in/johannajarvis" target="external" rel="noopener noreferrer">
             <img src="imgs/svgs/svg-linkedin.webp" alt="linkedin logo" width="50"> </a>
+        <div id="signature">
+            <img src="imgs/svgs/Insta_PFP.jpg" width="40" class="logo" alt="logo with two pink serif j's juxtaposing"> 
+            <p>JDESJGNS @ 2026</p>
+        </div>
     </footer>
 </body>
 </html>
