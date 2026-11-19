@@ -21,11 +21,12 @@
     /* color tokens */
     --color-text: black;
     --color-text-white: white;
+    --color-text-purple: #5C233B;
     --color-background: #E2DEF2;
     --color-background-button: #5C233B;
     --color-background-about: white;
     --color-header-footer: #5C233B;
-    --color-tag: #5C233B;
+    --color-tag-border: #5C233B;
     --color-link: red;/* might not need due to image linking*/
     --color-hover: red;
     --color-focus: blue;
@@ -44,9 +45,9 @@ body {
     background-color: var(--color-background);
     font-family: var(--font-main);
     width: 100%;
-    max-width: 1440px;
     min-width: 320px;
 }
+/*margin-bottom not exclusive TT */
 main p {
     line-height: 1.3rem;
     margin-bottom: 1rem;
@@ -57,17 +58,16 @@ main p {
     padding: 1rem 1rem 3rem;
 }
 
-h1,h2 {
+h1 {
     line-height: .8;
     font-weight: 600;
-}
-
-h1 {
     color: var(--color-text-white); 
     font-size: var(--font-size-extra-large);
 }
 
 h2 {
+    line-height: .8;
+    font-weight: 600;
     color: var(--color-text); 
     font-size: var(--font-size-large);
     padding: .5rem;
@@ -75,6 +75,11 @@ h2 {
     margin: 1rem 0rem;
 }
 
+h3 {
+
+}
+
+/* how to remove bullet points */
 nav {
     margin-bottom: 2rem;
 }
@@ -90,27 +95,28 @@ nav a {
 nav a.active {
     text-decoration: underline;
 }
-
 .header-footer img {
-    border-radius: 10px;}
+    border-radius: 10px;
+    margin-right: .5rem;
+}
 
+/* span not working */
 .header-footer p {
     color: var(--color-text-white);
     font-size: var(--font-size-large);
     font-weight: 400;
 }
 
-/* margin collapse! */
-section {
-    padding: 1rem;
-    border-bottom: 2px solid var(--color-text);
+.main-section {
+    padding: 0rem 1rem 2rem;
+    border-bottom: 2px solid red;
     margin: 1rem 0rem;
 }
 
-/* how do I separate these from the main section?? would add inline auto */
-.page {
+.project-section {
     padding: 1rem;
     margin-bottom: 4rem;
+    border-bottom: 2px solid blue;
 }
 
 section img { 
@@ -131,18 +137,18 @@ section video {
 
 /* HORIZONTAL */
 .category-button {
-    color:var(--color-text-white); background-color: var(--color-background-button); border-radius: 8px;
+    color:var(--color-text-purple); border-radius: 1rem; outline: 2px solid var(--color-tag-border);
     padding: .25em .5em;
-    width: 200px;
-    margin-inline: auto;
+    margin-right: .75rem;
 }
 
-.header-footer .logo {
-border-radius: 50px;}
+.callout {
+    font-weight: 800;
+}
 
-
-.contact-form {
-    max-width: 350px;}
+.signature-line {
+    color: var(--color-text-white)
+}
 
 nav a:focus-visible {
     outline: 2px solid var(--color-focus);
@@ -152,9 +158,17 @@ nav a:hover {
     color: var(--color-hover);
 }
 
-/*contact form*/
+.contact-form {
+    max-width: 350px,;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+/* used ai for a contact form layout*/
 .form-group {
-    margin-bottom:1.5rem;}
+    margin-bottom:1.5rem;
+    border-radius: 40px;
+}
 
 .form-group label {
     display:block; 
@@ -166,16 +180,24 @@ nav a:hover {
 .form-group focus-visible{
     outline: 2px solid var(--color-focus);}
 
+.header-footer .logo {
+border-radius: 50px;}
+
 /* do I add .wrapper for margin inline here?... centered img and not box akay*/
 #about-box {
-    background-color: var(--color-background-about); border-top-left-radius: 8px; border-top-right-radius: 8px; padding: 4px; width: 300px;
+    background-color: var(--color-background-about); 
+    border-top-left-radius: 8px; border-top-right-radius: 8px; 
+    padding: .25rem; 
+    width: 100%;
+    max-width: 800px;
+    margin-inline: auto;
 }
 
-#refferal-links {
-    margin-bottom: 2rem;
+div p {
+    padding: 1rem;
 }
 
 /* whats the issue??? */
-#referral-links imgs {
-    margin-right: .75rem;
+#referral-links {
+    margin-bottom: 1rem;
 }
