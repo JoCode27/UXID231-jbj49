@@ -28,8 +28,9 @@
     --color-header-footer: #5C233B;
     --color-tag-border: #5C233B;
     --color-link: red;/* might not need due to image linking*/
-    --color-hover: red;
+    --color-hover: red;/* not available on mobile kinda*/
     --color-focus: blue;
+    --color-section-border: black;
     /* font tokens */
     --font-main: "Jost", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     /* global system fallback */
@@ -47,15 +48,21 @@ body {
     width: 100%;
     min-width: 320px;
 }
-/*margin-bottom not exclusive TT */
+
 main p {
     line-height: 1.3rem;
     margin-bottom: 1rem;
 }
-/* padding shorthand: 1T, 1LR, 3B */
-.header-footer {
-    background-color: var(--color-header-footer); 
-    padding: 1rem 1rem 3rem;
+
+header {
+    background-color: var(--color-header-footer);
+    padding: 1rem;
+}
+
+footer {
+    background-color: var(--color-header-footer);
+    padding: 2rem;
+
 }
 
 h1 {
@@ -63,6 +70,10 @@ h1 {
     font-weight: 600;
     color: var(--color-text-white); 
     font-size: var(--font-size-extra-large);
+    margin-right: 7rem;
+    display: inline;
+    position: relative;
+    top: -15px;
 }
 
 h2 {
@@ -72,16 +83,15 @@ h2 {
     font-size: var(--font-size-large);
     padding: .5rem;
     text-align: center;
-    margin: 1rem 0rem;
+    margin: 1.5rem 0rem;
 }
 
-h3 {
-
+li {
+    margin-left: 1rem;
 }
 
-/* how to remove bullet points */
 nav {
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
 }
 
 nav a {
@@ -91,6 +101,17 @@ nav a {
     font-weight: 400;
     text-transform: lowercase;
 }
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0rem 0rem 1.5rem 0rem;
+}
+
+nav li {
+    margin-bottom: .5rem;
+}
+
 /* active page */
 nav a.active {
     text-decoration: underline;
@@ -100,7 +121,6 @@ nav a.active {
     margin-right: .5rem;
 }
 
-/* span not working */
 .header-footer p {
     color: var(--color-text-white);
     font-size: var(--font-size-large);
@@ -109,14 +129,25 @@ nav a.active {
 
 .main-section {
     padding: 0rem 1rem 2rem;
-    border-bottom: 2px solid red;
+    border-bottom: 2px solid var(--color-section-border);
     margin: 1rem 0rem;
 }
 
 .project-section {
     padding: 1rem;
     margin-bottom: 4rem;
-    border-bottom: 2px solid blue;
+    border-bottom: 2px solid var(--color-section-border);
+}
+
+
+.resume-section {
+    padding: 0rem 1rem 2rem;
+    border-bottom: 2px solid var(--color-section-border);
+    margin: 1rem 0rem;
+}
+
+.resume-section li {
+    padding: 1rem;
 }
 
 section img { 
@@ -146,8 +177,18 @@ section video {
     font-weight: 800;
 }
 
+#signature {
+    margin: 1rem 0rem;
+}
+
+/* how to center? */
 .signature-line {
-    color: var(--color-text-white)
+    color: var(--color-text-white);
+    font-size: var(--font-size-large);
+    padding: 0rem 0rem 1rem;
+    display: inline;
+    position: relative;
+    top: -12px;
 }
 
 nav a:focus-visible {
@@ -161,13 +202,12 @@ nav a:hover {
 .contact-form {
     max-width: 350px,;
     padding: 1rem;
-    margin: 1rem;
 }
 
-/* used ai for a contact form layout*/
+/* used ai for a contact form layout, can i custom the inputs*/
 .form-group {
     margin-bottom:1.5rem;
-    border-radius: 40px;
+    border-radius: 50px;
 }
 
 .form-group label {
@@ -183,7 +223,6 @@ nav a:hover {
 .header-footer .logo {
 border-radius: 50px;}
 
-/* do I add .wrapper for margin inline here?... centered img and not box akay*/
 #about-box {
     background-color: var(--color-background-about); 
     border-top-left-radius: 8px; border-top-right-radius: 8px; 
@@ -197,7 +236,6 @@ div p {
     padding: 1rem;
 }
 
-/* whats the issue??? */
 #referral-links {
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
 }
