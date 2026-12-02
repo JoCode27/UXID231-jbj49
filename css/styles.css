@@ -8,7 +8,7 @@
 /* semi-bold */
 @font-face {
     font-family: "Jost";
-    src: url("../fonts/Jost/Jost-Semibold.woff2") format("woff2");
+    src: url("../fonts/Jost/Jost-SemiBold.woff2") format("woff2");
     font-weight: 600;
 }
 /* asked chat, was no hyphen*/
